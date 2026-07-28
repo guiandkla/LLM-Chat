@@ -36,3 +36,6 @@ Exemplo de resposta a perguntas não relacionadas ao futebol:
 - [Groq](https://groq.com/) (Modelo: `llama-3.3-70b-versatile`)
 - [Uvicorn](https://www.uvicorn.org/)
 - [python-dotenv](https://pypi.org/project/python-dotenv/) (Carregamento de variáveis de ambiente)
+
+
+New README for KlaTec TV
